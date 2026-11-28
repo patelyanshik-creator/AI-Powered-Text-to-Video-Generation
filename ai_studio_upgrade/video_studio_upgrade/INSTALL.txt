@@ -1,0 +1,10 @@
+1. Download video_studio_upgrade.zip from ChatGPT and leave it in ~/Downloads.
+2. Run in Terminal:
+   cd ~/video-creator
+   source venv/bin/activate
+   unzip -o ~/Downloads/video_studio_upgrade.zip -d ~/video-creator/ai_studio_upgrade
+   python ai_studio_upgrade/upgrade.py
+   python studio_app.py
+3. Visit http://127.0.0.1:5050
+4. Stop server using Ctrl+C.
+Backups of main.py are created automatically with timestamps. Existing model files and outputs are not overwritten.
